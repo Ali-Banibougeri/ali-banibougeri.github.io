@@ -74,13 +74,13 @@
     "A cross-disciplinary background connecting software development, applied AI, and industrial domain knowledge.":"پیشینه‌ای میان‌رشته‌ای در پیوند توسعه نرم‌افزار، هوش مصنوعی کاربردی و دانش صنعت.",
     "I develop Python-based software and AI prototypes that turn messy data and complex workflows into usable tools. My experience includes web data collection, backend APIs, analytics, machine learning, deep learning, and early-stage LLM/RAG systems.":"نرم‌افزارهای پایتونی و نمونه‌های هوش مصنوعی می‌سازم که داده‌های پراکنده و فرایندهای پیچیده را به ابزارهای قابل استفاده تبدیل می‌کنند. تجربه من شامل گردآوری داده از وب، APIهای بک‌اند، تحلیل داده، یادگیری ماشین و عمیق و سامانه‌های اولیه LLM/RAG است.",
     "My background combines a B.Sc. in Petroleum Engineering from the Petroleum University of Technology in Abadan with field-based drilling operations experience at the National Iranian Drilling Company (NIDC). That experience gives me practical familiarity with rig workflows, drilling operations, safety procedures, and the operational context needed to interpret petroleum and industrial data.":"پیشینه من شامل کارشناسی مهندسی نفت از دانشگاه صنعت نفت در آبادان و تجربه میدانی عملیات حفاری در شرکت ملی حفاری ایران است. این تجربه شناخت عملی از گردش‌کار دکل، عملیات حفاری، الزامات ایمنی و زمینه عملیاتی لازم برای تفسیر داده‌های نفتی و صنعتی را برایم فراهم کرده است.",
-    "Alongside my M.Sc. studies in Artificial Intelligence, I work in HR and workforce planning at NIDC, focusing on enterprise process improvement and Odoo-based workflow automation. I am interested in connecting applied AI, information retrieval, and data engineering with real industrial problems.":"در کنار تحصیل کارشناسی ارشد هوش مصنوعی، در حوزه منابع انسانی و برنامه‌ریزی نیروی انسانی شرکت ملی حفاری فعالیت می‌کنم و بر بهبود فرایندهای سازمانی و اتوماسیون گردش‌کار با Odoo تمرکز دارم. علاقه‌مندم هوش مصنوعی کاربردی، بازیابی اطلاعات و مهندسی داده را به مسائل واقعی صنعت پیوند بدهم.",
+    "Alongside my M.Sc. studies in Artificial Intelligence, I work at the Deputy of Engineering, Research & Information Technology of the Ministry of Petroleum as a senior specialist for business review, data management, and analytics — building smart dashboards and data-engineering workflows over the Deputy's research and business data. I am interested in connecting applied AI, information retrieval, and data engineering with real industrial and government problems.":"در کنار تحصیل کارشناسی ارشد هوش مصنوعی، در معاونت مهندسی، پژوهش و فناوری اطلاعات وزارت نفت به‌عنوان کارشناس ارشد بررسی کسب‌وکار، مدیریت داده و تحلیل داده فعالیت می‌کنم؛ ساخت داشبوردهای هوشمند و طراحی گردش‌کارهای مهندسی داده برای داده‌های پژوهشی و کسب‌وکاری معاونت. علاقه‌مندم هوش مصنوعی کاربردی، بازیابی اطلاعات و مهندسی داده را به مسائل واقعی صنعت و حوزه دولتی پیوند بدهم.",
     "Python systems":"سامانه‌های پایتونی","LLM integration":"یکپارچه‌سازی LLM","Web data collection":"گردآوری داده وب","Petroleum data context":"زمینه داده‌های نفتی","Workflow automation":"اتوماسیون گردش‌کار",
     "Research direction":"مسیر پژوهشی","Exploring how RAG and graph-based retrieval can improve evidence-grounded question answering over technical and industrial documents.":"بررسی اینکه RAG و بازیابی مبتنی بر گراف چگونه می‌توانند پاسخ‌گویی مستند به پرسش‌ها درباره اسناد فنی و صنعتی را بهبود دهند.",
     "Working style":"شیوه کار","Prototype quickly, measure what matters, document decisions, and turn research ideas into maintainable software.":"نمونه‌سازی سریع، اندازه‌گیری معیارهای مهم، مستندسازی تصمیم‌ها و تبدیل ایده پژوهشی به نرم‌افزار قابل نگهداری.",
-    "02 / Experience":"۰۲ / سوابق","Professional experience":"تجربه حرفه‌ای","Enterprise process automation, Python development, and data-driven technology work.":"اتوماسیون فرایندهای سازمانی، توسعه پایتون و راهکارهای فناورانه مبتنی بر داده.",
+    "02 / Experience":"۰۲ / سوابق","Professional experience":"تجربه حرفه‌ای","Government data analytics, enterprise process automation, Python development, and data-driven technology work.":"تحلیل داده در بخش دولتی، اتوماسیون فرایندهای سازمانی، توسعه پایتون و راهکارهای فناورانه مبتنی بر داده.",
     "National Iranian Drilling Company (NIDC)":"شرکت ملی حفاری ایران",
-    "Ahvaz, Iran · Continuous employment across field operations and workforce planning":"اهواز، ایران · سابقه پیوسته از عملیات میدانی تا برنامه‌ریزی نیروی انسانی",
+    "Ahvaz, Iran · From field operations to workforce planning":"اهواز، ایران · از عملیات میدانی تا برنامه‌ریزی نیروی انسانی",
     "HR & Workforce Planning Specialist":"کارشناس منابع انسانی و برنامه‌ریزی نیروی انسانی",
     "Work on workforce-planning and HR process analysis in an industrial organization.":"فعالیت در حوزه برنامه‌ریزی نیروی انسانی و تحلیل فرایندهای منابع انسانی در یک سازمان صنعتی.",
     "Design Odoo-based performance-evaluation workflows and management decision-support views.":"طراحی گردش‌کارهای ارزیابی عملکرد مبتنی بر Odoo و نماهای پشتیبان تصمیم مدیریتی.",
@@ -118,8 +118,16 @@
     "© Ali Bani Bougeri · Applied AI & Python Engineering":"© علی بنی‌بوگری · هوش مصنوعی کاربردی و مهندسی پایتون",
     "Applied AI · Python · Petroleum & industrial data context":"هوش مصنوعی کاربردی · پایتون · داده‌های نفت و صنعت",
 
-    "Oct 2024 — Present":"اکتبر ۲۰۲۴ تا اکنون",
-    "Jun 2026 — Present":"ژوئن ۲۰۲۶ تا اکنون",
+    "Oct 2024 — Dec 2026":"اکتبر ۲۰۲۴ تا دسامبر ۲۰۲۶",
+    "Jun 2026 — Dec 2026":"ژوئن ۲۰۲۶ تا دسامبر ۲۰۲۶",
+    "Senior Specialist — Business Review, Data Management & Analytics":"کارشناس ارشد بررسی کسب‌وکار، مدیریت داده و تحلیل داده",
+    "Ministry of Petroleum · Deputy of Engineering, Research & Information Technology":"وزارت نفت · معاونت مهندسی، پژوهش و فناوری اطلاعات",
+    "Dec 2026 — Present":"دسامبر ۲۰۲۶ تا اکنون",
+    "Review business processes and manage the Deputy's research and business data as a senior specialist.":"بررسی فرایندهای کسب‌وکار و مدیریت داده‌های پژوهشی و کسب‌وکاری معاونت در نقش کارشناس ارشد.",
+    "Design and build smart management dashboards that turn operational and research data into decision-support views.":"طراحی و ساخت داشبوردهای هوشمند مدیریتی برای تبدیل داده‌های عملیاتی و پژوهشی به نماهای پشتیبان تصمیم.",
+    "Develop data engineering and analytics workflows — collection, cleaning, modeling, and reporting — with Python and SQL.":"توسعه گردش‌کارهای مهندسی و تحلیل داده — گردآوری، پاک‌سازی، مدل‌سازی و گزارش‌دهی — با پایتون و SQL.",
+    "Smart dashboards":"داشبوردهای هوشمند",
+    "Data engineering":"مهندسی داده",
     "Oct 2024 — Mar 2026":"اکتبر ۲۰۲۴ تا مارس ۲۰۲۶",
     "Apr 2024 — Oct 2024":"آوریل ۲۰۲۴ تا اکتبر ۲۰۲۴",
     "May 2023 — Mar 2024":"مه ۲۰۲۳ تا مارس ۲۰۲۴",
@@ -192,6 +200,7 @@
 
   const originals = new WeakMap();
   let current = "en";
+  const attrOriginals = new WeakMap();
   function rememberAndTranslate(root=document.body) {
     const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
     const list=[];
@@ -221,9 +230,10 @@
     document.querySelectorAll("[placeholder],[title],[aria-label]").forEach(el=>{
       ["placeholder","title","aria-label"].forEach(attr=>{
         if(!el.hasAttribute(attr))return;
-        const value=el.getAttribute(attr);
-        if(!el.dataset["i18nOriginal"+attr])el.dataset["i18nOriginal"+attr]=value;
-        const orig=el.dataset["i18nOriginal"+attr];
+        let store=attrOriginals.get(el);
+        if(!store){store={};attrOriginals.set(el,store)}
+        if(!(attr in store))store[attr]=el.getAttribute(attr);
+        const orig=store[attr];
         el.setAttribute(attr,current==="fa"?(translations[orig]||orig):orig);
       });
     });
